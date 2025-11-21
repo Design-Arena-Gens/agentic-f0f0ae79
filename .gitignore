@@ -234,7 +234,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
 lib64/
 parts/
 sdist/
@@ -883,7 +882,6 @@ venv.bak/
 *.json
 *.xml
 *.parquet
-data/
 datasets/
 
 # ===== CUSTOM PROJECT FILES =====
@@ -913,5 +911,10 @@ config/database.yml
 *.rar
 *.tar
 *.zip
+
+# Allow essential project manifests
+!package.json
+!tsconfig.json
+!.eslintrc.json
 
 # ===== END =====

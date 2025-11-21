@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 min-h-screen antialiased;
+}
+
+a {
+  @apply text-emerald-400 hover:text-emerald-300 transition;
+}
+
+input, textarea, select {
+  @apply bg-slate-900 border border-slate-700 focus:border-emerald-400 focus:ring-emerald-500/50 focus:outline-none rounded-lg px-4 py-3 text-slate-100 placeholder-slate-400;
+}
+
+button {
+  @apply rounded-lg px-4 py-3 font-semibold;
+}
